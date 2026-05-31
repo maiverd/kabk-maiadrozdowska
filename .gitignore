@@ -1,3 +1,8 @@
 .DS_Store
 .vscode
 node_modules
+
+PUSH-*.ps1
+FIX-AND-PUSH.ps1
+README-FIRST.txt
+PUSH-ME.sh

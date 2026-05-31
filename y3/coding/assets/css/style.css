@@ -1,12 +1,13 @@
-/* grabs TestType from the system if it's installed.
-   the local() names below vary depending on how it was registered */
+/* TestType — prefer the bundled file, fall back to the local install if present */
 @font-face {
   font-family: 'TestType';
   src: local('TestType Style 2'),
        local('Test Type Style 2'),
        local('TestType-Style2'),
        local('TestTypeStyle2'),
-       local('TestType');
+       local('TestType'),
+       url('../fonts/TestType.woff2') format('woff2'),
+       url('../fonts/TestType.woff') format('woff');
   font-display: swap;
 }
 

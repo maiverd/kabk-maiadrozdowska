@@ -1,0 +1,21 @@
+{
+  "cleanUrls": false,
+  "rewrites": [
+    { "source": "/y3/coding/zip", "destination": "/y3/coding/coding.zip" }
+  ],
+  "headers": [
+    {
+      "source": "/y3/coding/zip",
+      "headers": [
+        { "key": "Content-Type", "value": "application/zip" },
+        { "key": "Content-Disposition", "value": "attachment; filename=\"coding.zip\"" }
+      ]
+    },
+    {
+      "source": "/y3/coding/coding.zip",
+      "headers": [
+        { "key": "Content-Disposition", "value": "attachment; filename=\"coding.zip\"" }
+      ]
+    }
+  ]
+}
